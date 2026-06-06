@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Haircut barber shop landing page">
+  <title>Haircut | Barber Shop</title>
+  <link rel="icon" type="image/png" href="assets/img/logo/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header" id="top">
+      <div class="container site-header__inner">
+        <a class="brand" href="#top" aria-label="Haircut home">
+          <img src="assets/img/logo/logo.png" alt="Haircut logo">
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" data-site-nav>
+          <a href="#top">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#team">Team</a>
+          <a href="#blog">Blog</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Hero slider">
+        <div class="hero__slides" data-hero-track>
+          <article class="hero__slide is-active" data-slide style="background-image: url('assets/img/slider/slider-1.jpg');">
+            <div class="container hero__content">
+              <p class="eyebrow">Welcome To Haircut!</p>
+              <h1>Professional Barber Shop For Men's Only</h1>
+              <p class="hero__text">
+                There are many variations of passages orem psum available but the majority have suffered
+                alteration in some form by injected humour or randomised words which don't look even making
+                it look like readable slightly believable.
+              </p>
+              <div class="hero__actions">
+                <a class="btn btn--primary" href="#about">About More</a>
+                <a class="btn btn--ghost" href="#services">Learn More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="hero__slide" data-slide style="background-image: url('assets/img/slider/slider-2.jpg');">
+            <div class="container hero__content">
+              <p class="eyebrow">Welcome To Haircut!</p>
+              <h2>Fresh Cuts, Sharp Beards, Premium Style</h2>
+              <p class="hero__text">
+                Skilled barbers, modern techniques, and a relaxed atmosphere come together to give you a
+                confident look for work, weekends, and everything in between.
+              </p>
+              <div class="hero__actions">
+                <a class="btn btn--primary" href="#about">About More</a>
+                <a class="btn btn--ghost" href="#gallery">See Gallery</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="hero__slide" data-slide style="background-image: url('assets/img/slider/slider-3.jpg');">
+            <div class="container hero__content">
+              <p class="eyebrow">Welcome To Haircut!</p>
+              <h2>Barbering Built Around Comfort And Detail</h2>
+              <p class="hero__text">
+                From classic haircuts to beard shaping and color care, we focus on clean finishes,
+                personalized service, and the little details that make the difference.
+              </p>
+              <div class="hero__actions">
+                <a class="btn btn--primary" href="#team">Meet Team</a>
+                <a class="btn btn--ghost" href="#blog">Latest Blog</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="hero__controls container">
+          <button type="button" class="hero__arrow" aria-label="Previous slide" data-hero-prev>&larr;</button>
+          <div class="hero__dots" data-hero-dots></div>
+          <button type="button" class="hero__arrow" aria-label="Next slide" data-hero-next>&rarr;</button>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="container feature-grid">
+          <article class="feature-card">
+            <img src="assets/img/icon/barber.svg" alt="" loading="lazy">
+            <h3>Trending Haircut</h3>
+            <p>There are many variations of passages available but the page majority have suffered.</p>
+          </article>
+          <article class="feature-card">
+            <img src="assets/img/icon/book.svg" alt="" loading="lazy">
+            <h3>Book Online</h3>
+            <p>There are many variations of passages available but the page majority have suffered.</p>
+          </article>
+          <article class="feature-card feature-card--highlight">
+            <img src="assets/img/icon/affordable-price.svg" alt="" loading="lazy">
+            <h3>Affordable Price</h3>
+            <p>There are many variations of passages available but the page majority have suffered.</p>
+          </article>
+          <article class="feature-card">
+            <img src="assets/img/icon/quality.svg" alt="" loading="lazy">
+            <h3>Quality Haircut</h3>
+            <p>There are many variations of passages available but the page majority have suffered.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--about" id="about">
+        <div class="container split-layout">
+          <div class="media-card">
+            <img src="assets/img/about/01.jpg" alt="Barber shop interior" loading="lazy">
+          </div>
+          <div class="content-card">
+            <p class="eyebrow eyebrow--dark">About Us</p>
+            <h2>We Provide Trendy &amp; Smart Haircut For You</h2>
+            <p>
+              There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+              alteration in some form, by injected humour, or randomised words which don't look even slightly believable.
+            </p>
+            <ul class="check-list">
+              <li>At vero eos et accusamus et iusto odio</li>
+              <li>Established fact that a reader will be distracted</li>
+              <li>Sed ut perspiciatis unde omnis iste natus sit</li>
+            </ul>
+            <a class="btn btn--primary" href="#services">Discover More</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--muted" id="services">
+        <div class="container">
+          <div class="section-heading section-heading--center">
+            <p class="eyebrow eyebrow--dark">Services</p>
+            <h2>What We Offer</h2>
+          </div>
+
+          <div class="card-grid card-grid--services">
+            <article class="service-card">
+              <img src="assets/img/service/01.jpg" alt="Hair styling service" loading="lazy">
+              <div>
+                <h3>Hair Styling</h3>
+                <p>There are many variations of passages available.</p>
+                <a href="#contact">Read More</a>
+              </div>
+            </article>
+            <article class="service-card">
+              <img src="assets/img/service/02.jpg" alt="Hair cut service" loading="lazy">
+              <div>
+                <h3>Hair Cut</h3>
+                <p>There are many variations of passages available.</p>
+                <a href="#contact">Read More</a>
+              </div>
+            </article>
+            <article class="service-card">
+              <img src="assets/img/service/03.jpg" alt="Hair color service" loading="lazy">
+              <div>
+                <h3>Hair Color</h3>
+                <p>There are many variations of passages available.</p>
+                <a href="#contact">Read More</a>
+              </div>
+            </article>
+            <article class="service-card">
+              <img src="assets/img/service/04.jpg" alt="Hair wash service" loading="lazy">
+              <div>
+                <h3>Hair Wash</h3>
+                <p>There are many variations of passages available.</p>
+                <a href="#contact">Read More</a>
+              </div>
+            </article>
+            <article class="service-card">
+              <img src="assets/img/service/05.jpg" alt="Face mask service" loading="lazy">
+              <div>
+                <h3>Face Mask</h3>
+                <p>There are many variations of passages available.</p>
+                <a href="#contact">Read More</a>
+              </div>
+            </article>
+            <article class="service-card">
+              <img src="assets/img/service/06.jpg" alt="Shave service" loading="lazy">
+              <div>
+                <h3>Shave</h3>
+                <p>There are many variations of passages available.</p>
+                <a href="#contact">Read More</a>
+              </div>
+            </article>
+            <article class="service-card">
+              <img src="assets/img/service/07.jpg" alt="Beard trim service" loading="lazy">
+              <div>
+                <h3>Beard Trim</h3>
+                <p>There are many variations of passages available.</p>
+                <a href="#contact">Read More</a>
+              </div>
+            </article>
+            <article class="service-card">
+              <img src="assets/img/service/08.jpg" alt="Mustache trim service" loading="lazy">
+              <div>
+                <h3>Mustache Trim</h3>
+                <p>There are many variations of passages available.</p>
+                <a href="#contact">Read More</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="gallery">
+        <div class="container">
+          <div class="section-heading section-heading--center">
+            <p class="eyebrow eyebrow--dark">Gallery</p>
+            <h2>Explore Gallery</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Gallery categories">
+            <button class="filter-button is-active" type="button" data-filter="all">All</button>
+            <button class="filter-button" type="button" data-filter="haircut">Haircut</button>
+            <button class="filter-button" type="button" data-filter="shave">Shave</button>
+            <button class="filter-button" type="button" data-filter="wash">Hair Wash</button>
+            <button class="filter-button" type="button" data-filter="color">Hair Color</button>
+            <button class="filter-button" type="button" data-filter="beard">Beard Trim</button>
+          </div>
+
+          <div class="gallery-grid">
+            <article class="gallery-card" data-category="haircut shave">
+              <img src="assets/img/gallery/01.jpg" alt="Hair color style" loading="lazy">
+              <div class="gallery-card__content">
+                <p>Haircut</p>
+                <h3>Hair Color</h3>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="shave wash">
+              <img src="assets/img/gallery/02.jpg" alt="Barber service scene" loading="lazy">
+              <div class="gallery-card__content">
+                <p>Haircut</p>
+                <h3>Hair Color</h3>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="wash color beard">
+              <img src="assets/img/gallery/03.jpg" alt="Salon styling result" loading="lazy">
+              <div class="gallery-card__content">
+                <p>Haircut</p>
+                <h3>Hair Color</h3>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="shave color">
+              <img src="assets/img/gallery/04.jpg" alt="Hair treatment close-up" loading="lazy">
+              <div class="gallery-card__content">
+                <p>Haircut</p>
+                <h3>Hair Color</h3>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="haircut color beard">
+              <img src="assets/img/gallery/05.jpg" alt="Modern haircut style" loading="lazy">
+              <div class="gallery-card__content">
+                <p>Haircut</p>
+                <h3>Hair Color</h3>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="color wash">
+              <img src="assets/img/gallery/06.jpg" alt="Professional styling session" loading="lazy">
+              <div class="gallery-card__content">
+                <p>Haircut</p>
+                <h3>Hair Color</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="container stats-grid">
+          <article class="stat-card">
+            <img src="assets/img/icon/haircut.svg" alt="" loading="lazy">
+            <div>
+              <strong data-counter="1200">0</strong>
+              <p>+ Total Work Done</p>
+            </div>
+          </article>
+          <article class="stat-card">
+            <img src="assets/img/icon/happy.svg" alt="" loading="lazy">
+            <div>
+              <strong data-counter="950">0</strong>
+              <p>+ Happy Clients</p>
+            </div>
+          </article>
+          <article class="stat-card">
+            <img src="assets/img/icon/barber-2.svg" alt="" loading="lazy">
+            <div>
+              <strong data-counter="350">0</strong>
+              <p>+ Experts Team</p>
+            </div>
+          </article>
+          <article class="stat-card">
+            <img src="assets/img/icon/experience.svg" alt="" loading="lazy">
+            <div>
+              <strong data-counter="50">0</strong>
+              <p>+ Years Of Experience</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--video">
+        <div class="container">
+          <div class="section-heading section-heading--center">
+            <p class="eyebrow">Video</p>
+            <h2>Let's Check Our Video</h2>
+          </div>
+
+          <div class="video-banner" style="background-image: url('assets/img/video/01.jpg');">
+            <a class="play-button" href="https://www.youtube.com/watch?v=jLS3DrTJrpI" target="_blank" rel="noreferrer">
+              <span aria-hidden="true">&#9658;</span>
+              <span>Play Video</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--muted" id="team">
+        <div class="container">
+          <div class="section-heading section-heading--center">
+            <p class="eyebrow eyebrow--dark">Team</p>
+            <h2>Meet Our Team</h2>
+          </div>
+
+          <div class="card-grid card-grid--team">
+            <article class="team-card">
+              <img src="assets/img/team/01.jpg" alt="Chad Smith" loading="lazy">
+              <div class="team-card__content">
+                <h3>Chad Smith</h3>
+                <p>Hair Cutter</p>
+              </div>
+            </article>
+            <article class="team-card">
+              <img src="assets/img/team/02.jpg" alt="Malisok Fie" loading="lazy">
+              <div class="team-card__content">
+                <h3>Malisok Fie</h3>
+                <p>Hair Cutter</p>
+              </div>
+            </article>
+            <article class="team-card">
+              <img src="assets/img/team/03.jpg" alt="Arron Rodri" loading="lazy">
+              <div class="team-card__content">
+                <h3>Arron Rodri</h3>
+                <p>Hair Cutter</p>
+              </div>
+            </article>
+            <article class="team-card">
+              <img src="assets/img/team/04.jpg" alt="Tony Pinto" loading="lazy">
+              <div class="team-card__content">
+                <h3>Tony Pinto</h3>
+                <p>Hair Cutter</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--testimonials">
+        <div class="container">
+          <div class="section-heading section-heading--center">
+            <p class="eyebrow">Testimonials</p>
+            <h2>What Client Say's</h2>
+          </div>
+
+          <div class="testimonial-slider" data-testimonials>
+            <article class="testimonial-card is-active" data-testimonial>
+              <div class="testimonial-card__stars">★★★★★</div>
+              <p>
+                There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                alteration in some form, by injected humour, or randomised words even slightly believable.
+              </p>
+              <div class="testimonial-card__author">
+                <img src="assets/img/testimonial/01.jpg" alt="Sylviak Green" loading="lazy">
+                <div>
+                  <h3>Sylviak Green</h3>
+                  <span>Clients</span>
+                </div>
+                <img class="testimonial-card__quote" src="assets/img/icon/quote.svg" alt="" loading="lazy">
+              </div>
+            </article>
+            <article class="testimonial-card" data-testimonial>
+              <div class="testimonial-card__stars">★★★★★</div>
+              <p>
+                There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                alteration in some form, by injected humour, or randomised words even slightly believable.
+              </p>
+              <div class="testimonial-card__author">
+                <img src="assets/img/testimonial/02.jpg" alt="Gordo Novak" loading="lazy">
+                <div>
+                  <h3>Gordo Novak</h3>
+                  <span>Clients</span>
+                </div>
+                <img class="testimonial-card__quote" src="assets/img/icon/quote.svg" alt="" loading="lazy">
+              </div>
+            </article>
+            <article class="testimonial-card" data-testimonial>
+              <div class="testimonial-card__stars">★★★★★</div>
+              <p>
+                There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                alteration in some form, by injected humour, or randomised words even slightly believable.
+              </p>
+              <div class="testimonial-card__author">
+                <img src="assets/img/testimonial/03.jpg" alt="Reid E Butt" loading="lazy">
+                <div>
+                  <h3>Reid E Butt</h3>
+                  <span>Clients</span>
+                </div>
+                <img class="testimonial-card__quote" src="assets/img/icon/quote.svg" alt="" loading="lazy">
+              </div>
+            </article>
+            <article class="testimonial-card" data-testimonial>
+              <div class="testimonial-card__stars">★★★★★</div>
+              <p>
+                There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                alteration in some form, by injected humour, or randomised words even slightly believable.
+              </p>
+              <div class="testimonial-card__author">
+                <img src="assets/img/testimonial/04.jpg" alt="Parker Jimenez" loading="lazy">
+                <div>
+                  <h3>Parker Jimenez</h3>
+                  <span>Clients</span>
+                </div>
+                <img class="testimonial-card__quote" src="assets/img/icon/quote.svg" alt="" loading="lazy">
+              </div>
+            </article>
+          </div>
+
+          <div class="testimonial-dots" data-testimonial-dots></div>
+        </div>
+      </section>
+
+      <section class="section" id="blog">
+        <div class="container">
+          <div class="section-heading section-heading--center">
+            <p class="eyebrow eyebrow--dark">Our Blog</p>
+            <h2>Latest News &amp; Blog</h2>
+          </div>
+
+          <div class="card-grid card-grid--blog">
+            <article class="blog-card">
+              <img src="assets/img/blog/01.jpg" alt="Blog post preview 1" loading="lazy">
+              <div class="blog-card__body">
+                <p class="blog-card__meta">By Alicia Davis | March 17, 2025</p>
+                <h3>There are many variations of passages orem psum available suffered.</h3>
+                <a href="#contact">Read More</a>
+              </div>
+            </article>
+            <article class="blog-card">
+              <img src="assets/img/blog/02.jpg" alt="Blog post preview 2" loading="lazy">
+              <div class="blog-card__body">
+                <p class="blog-card__meta">By Alicia Davis | March 17, 2025</p>
+                <h3>There are many variations of passages orem psum available suffered.</h3>
+                <a href="#contact">Read More</a>
+              </div>
+            </article>
+            <article class="blog-card">
+              <img src="assets/img/blog/03.jpg" alt="Blog post preview 3" loading="lazy">
+              <div class="blog-card__body">
+                <p class="blog-card__meta">By Alicia Davis | March 17, 2025</p>
+                <h3>There are many variations of passages orem psum available suffered.</h3>
+                <a href="#contact">Read More</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--contact" id="contact">
+        <div class="container">
+          <div class="section-heading section-heading--center">
+            <p class="eyebrow eyebrow--dark">Contact</p>
+            <h2>Book Your Style On WhatsApp</h2>
+            <p>Fill the form and continue directly to WhatsApp with your details.</p>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card__info">
+              <h3>Quick Booking</h3>
+              <p>Choose your style, add your 10-digit number, and we will open WhatsApp with your ready message.</p>
+              <ul class="contact-points">
+                <li>WhatsApp Number: 8421796482</li>
+                <li>Name, phone, and style included automatically</li>
+                <li>Opens the WhatsApp app first on supported laptops</li>
+              </ul>
+            </div>
+
+            <form class="contact-form" data-whatsapp-form>
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" placeholder="Enter your name" required>
+              </label>
+
+              <label>
+                <span>Number</span>
+                <input
+                  type="tel"
+                  name="number"
+                  placeholder="Enter 10 digit number"
+                  inputmode="numeric"
+                  pattern="[0-9]{10}"
+                  minlength="10"
+                  maxlength="10"
+                  required
+                >
+              </label>
+
+              <label>
+                <span>Style</span>
+                <select name="style" required>
+                  <option value="">Select a style</option>
+                  <option value="Hair Styling">Hair Styling</option>
+                  <option value="Hair Cut">Hair Cut</option>
+                  <option value="Hair Color">Hair Color</option>
+                  <option value="Hair Wash">Hair Wash</option>
+                  <option value="Face Mask">Face Mask</option>
+                  <option value="Shave">Shave</option>
+                  <option value="Beard Trim">Beard Trim</option>
+                  <option value="Mustache Trim">Mustache Trim</option>
+                </select>
+              </label>
+
+              <button class="btn btn--primary" type="submit">Continue To WhatsApp</button>
+              <p class="form-note" data-form-note></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="partners" aria-label="Partner logos">
+        <div class="container">
+          <div class="partner-strip">
+            <div class="partner-strip__track">
+              <img src="assets/img/partner/01.png" alt="Partner logo" loading="lazy">
+              <img src="assets/img/partner/02.png" alt="Partner logo" loading="lazy">
+              <img src="assets/img/partner/01.png" alt="Partner logo" loading="lazy">
+              <img src="assets/img/partner/02.png" alt="Partner logo" loading="lazy">
+              <img src="assets/img/partner/01.png" alt="Partner logo" loading="lazy">
+              <img src="assets/img/partner/02.png" alt="Partner logo" loading="lazy">
+              <img src="assets/img/partner/01.png" alt="Partner logo" loading="lazy">
+              <img src="assets/img/partner/02.png" alt="Partner logo" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <section>
+          <img class="site-footer__logo" src="assets/img/logo/logo.png" alt="Haircut logo">
+          <p>
+            We are many variations of passages orem psum available but the majority have suffered alteration
+            in some form, by injected humour, or randomised words which look even slightly believable.
+          </p>
+          <div class="footer-social">
+            <a href="#top" aria-label="Facebook">Fb</a>
+            <a href="#top" aria-label="Twitter">X</a>
+            <a href="#top" aria-label="LinkedIn">In</a>
+            <a href="#top" aria-label="YouTube">Yt</a>
+          </div>
+        </section>
+
+        <section>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">FAQ's</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#team">Terms Of Service</a></li>
+            <li><a href="#blog">Privacy Policy</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Get In Touch</h3>
+          <ul class="footer-contact">
+            <li><a href="tel:+21236547898">+2 123 654 7898</a></li>
+            <li>25/B Milford Road, New York</li>
+            <li><a href="mailto:info@example.com">info@example.com</a></li>
+            <li>Sun - Fri (10AM - 08PM)</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Newsletter</h3>
+          <p>Subscribe our newsletter to get latest update &amp; news.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your Email" aria-label="Your email">
+            <button class="btn btn--primary" type="submit">Subscribe Now</button>
+          </form>
+        </section>
+      </div>
+
+      <div class="site-footer__bottom">
+        <div class="container">
+          <p>&copy; Copyright <span data-year></span> Haircut. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
